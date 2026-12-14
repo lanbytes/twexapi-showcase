@@ -4,6 +4,10 @@ Official documentation and developer guide for TwexAPI.
 
 This repository contains a static TwexAPI docs and showcase MVP. It is built with plain HTML, CSS, and JavaScript so it can be opened directly, hosted as static files, or evolved into a larger docs system as the API surface grows.
 
+## Code examples
+
+Ready-to-run Python scripts are in [twitter-api-python-examples](https://github.com/lanbytes/twitter-api-python-examples). They search tweets, export followers, look up profiles in bulk and save X articles as Markdown, using the [Twitter API on RapidAPI](https://rapidapi.com/yeahjjyy/api/twitter-api-search-tweets-followers-profiles). They need only the Python 3 standard library.
+
 ## View locally
 
 Open `index.html` in a browser.
