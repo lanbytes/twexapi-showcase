@@ -8,6 +8,12 @@ This repository contains a static TwexAPI docs and showcase MVP. It is built wit
 
 Ready-to-run Python scripts are in [twitter-api-python-examples](https://github.com/lanbytes/twitter-api-python-examples). They search tweets, export followers, look up profiles in bulk and save X articles as Markdown, using the [Twitter API on RapidAPI](https://rapidapi.com/yeahjjyy/api/twitter-api-search-tweets-followers-profiles). They need only the Python 3 standard library.
 
+## MCP server
+
+TwexAPI also runs a hosted MCP server at `https://api.twexapi.io/mcp` (Streamable HTTP) for Claude, Cursor and other AI clients. Sign in with OAuth, or send a TwexAPI key as a Bearer token.
+
+[![TwexAPI MCP connector](https://glama.ai/mcp/connectors/io.twexapi/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.twexapi/mcp)
+
 ## View locally
 
 Open `index.html` in a browser.
