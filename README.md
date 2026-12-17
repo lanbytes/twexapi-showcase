@@ -14,6 +14,12 @@ TwexAPI also runs a hosted MCP server at `https://api.twexapi.io/mcp` (Streamabl
 
 [![TwexAPI MCP connector](https://glama.ai/mcp/connectors/io.twexapi/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.twexapi/mcp)
 
+## Endpoint guides & pricing
+
+- [Twitter Search API](https://twexapi.io/twitter-search-api) — keyword, hashtag, and date-range search (`~$0.15/1K`)
+- [Twitter Scraper API](https://twexapi.io/twitter-scraper) & [Twitter Followers API](https://twexapi.io/twitter-followers-api) — timelines, profiles, replies, and follower exports (`~$0.05/1K`)
+- [X MCP Server Guide](https://twexapi.io/twitter-mcp-server) & [twitterapi.io vs TwexAPI](https://twexapi.io/compare/twitterapi-io-vs-twexapi)
+
 ## View locally
 
 Open `index.html` in a browser.
